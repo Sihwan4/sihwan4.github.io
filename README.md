@@ -1,4 +1,4 @@
-## 공개강의/저서
+## 추천 공개강의/저서 모음
 
 - Reinforcement learning
   - web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf
