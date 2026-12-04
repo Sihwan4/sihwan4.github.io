@@ -29,11 +29,6 @@
 
 
 
-
-## 논문
-
-- arXiv-2608.02799v1 nonstandard
-
 ## 개인 리포지토리
 
 - [AI Conference DBs](https://www.datatangerine.com/ai-conference-dbs/)
