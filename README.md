@@ -1,5 +1,3 @@
-# Welcome
-
 ## 공개강의/저서
 
 - Reinforcement learning
