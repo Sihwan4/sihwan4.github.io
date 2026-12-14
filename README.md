@@ -1,7 +1,17 @@
 ## 추천 공개강의/저서 모음
+- Stanford
+| 과목명 | 핵심 포커스 | CS 관점 추천 포인트 |
+| --- | --- | --- |
+| **CS336** | LLM 밑바닥 구현 & 시스템 | GPU 커널 최적화, 분산 학습, 스케일링 법칙 실습 |
+| **CS224N** | 딥러닝 기반 자연어 처리 | 파이토치(PyTorch)로 핵심 NLP/LLM 모델 직접 구현 |
+| **CS229** | 머신러닝 이론 및 수학 | 알고리즘의 수학적 증명과 최적화의 기본기 확립 |
+| **CS329S** | ML 시스템 설계 (MLOps) | 실제 서비스 배포 아키텍처와 엔지니어링 트레이드오프 |
+| **CS234 / CS224R** | (심층) 강화학습 | 순차적 의사결정 알고리즘 및 최신 LLM 정렬·추론 원리 |
 
 - Reinforcement learning
   - web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf
+
+- CME 295, CME 296
 
 -  컴퓨터 비전 공개강의
 	- 스탠포드
