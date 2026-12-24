@@ -38,7 +38,11 @@
 	  - 2021년 강의
 	  - http://www.kocw.net/home/cview.do?cid=ed866750e14cedd6
 
-
+- 양자역학 (Quantum Mechanics)
+  - MIT OCW – 8.04 Quantum Physics I (Spring 2013)
+    - https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/pages/syllabus/
+  - Stanford – Quantum Mechanics (The Theoretical Minimum)
+    - https://www.youtube.com/watch?v=iJfw6lDlTuA
 
 
 ## 개인 리포지토리
