@@ -43,7 +43,7 @@
     - https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/pages/syllabus/
   - Stanford – Quantum Mechanics (The Theoretical Minimum)
     - https://www.youtube.com/watch?v=iJfw6lDlTuA&list=PL701CD168D02FF56F
-	- [국문 요약](https://github.com/Sihwan4/physics/tree/main/the-theoretical-minimum)
+	- [국문 요약](https://www.datatangerine.com/physics/the-theoretical-minimum/the%20theoretical%20minimum%20-%20script%20%EC%9A%94%EC%95%BD.pdf)
 
 
 ## 개인 리포지토리
